@@ -38,6 +38,24 @@ Without `layout` the single `hero.image` is used, so deleting `layout` and
 `panels` returns a poster to its single photo. Keep `hero.image` filled in as
 that fallback.
 
+## Concept renderings
+
+Projects without hardware yet get a concept image, built from a script rather
+than generated: `posters/concepts/<slug>.py` models the machine in Blender from
+simple bevelled parts, and `concepts/studio.py` supplies the shared look (dark
+backdrop, Western-purple glow, purple rim lights, palette, camera). Each image is
+captioned "Concept rendering" on the poster.
+
+There is one script each for SPROUT, SUBLIME, BLOOM, QUACK, HaloAir and Magic
+Water. `just concepts sublime` (or several names) re-renders
+`posters/images/<slug>-concept.png`. It needs Blender 4.3 and takes 5-10 minutes
+per image on CPU; CI uses the committed PNGs and does not run Blender.
+
+Every image shares the studio: the shared palette (#100B18, #241338,
+Western Purple #4F2683, #9676BE, #D7D3DF), a three-quarter view through an 85 mm
+lens, and the product kept mostly in shadow with one functional feature lit.
+Change the look in `studio.py`, not per project, so the set stays consistent.
+
 ## Checks the build makes
 
 - The poster fits on one page. The layout flows, so text that does not fit

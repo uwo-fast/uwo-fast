@@ -48,6 +48,10 @@ posters:
 posters-preview:
     {{ python }} scripts/build_posters.py --png
 
+# Re-render concept images with Blender, e.g. `just concepts sublime`. Local only; CI does not run Blender.
+concepts +NAMES:
+    for name in {{ NAMES }}; do blender -b --factory-startup --python posters/concepts/$name.py -- posters/images/$name-concept.png; done
+
 # CI equivalent: tests plus a clean full build. Run before committing.
 check: test clean build posters
 
