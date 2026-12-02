@@ -86,7 +86,9 @@
 \vspace{8pt}{\color{rule}\rule{\textwidth}{0.6pt}}\vspace{14pt}
 
 \kicker{$eyebrow$}\\[4pt]
-{\condensed\bfseries\fontsize{54}{54}\selectfont $title$}\\[8pt]
+% Every title reserves room for descenders, whether or not it has any, so a
+% g, p, y or Q does not push the subtitle down on some posters and not others.
+{\condensed\bfseries\fontsize{54}{54}\selectfont\vphantom{Hg}\smash{$title$}}\\[1pt]
 {\fontsize{19}{23}\selectfont\color{muted} $subtitle$}
 
 \vspace{12pt}
@@ -114,6 +116,9 @@ $else$
       {{\condensed\bfseries IMAGE NEEDED}\\[2pt]$it.placeholder$};
 $endif$
   \end{scope}
+$endfor$
+% Credits go on last, so no later panel's photo can cover one.
+$for(hero_panels)$
 $if(it.credit)$
   \node[anchor=$it.credit_anchor$,fill=black,fill opacity=0.55,text opacity=1,text=white,
         font=\fontsize{6}{7.5}\selectfont,inner xsep=4pt,inner ysep=2pt] at ($it.credit_x$,$it.credit_y$) {$it.credit$};
