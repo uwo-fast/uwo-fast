@@ -13,9 +13,9 @@ hero:
   - image: images/join-fast-hero.jpg
     credit: Agrivoltaic agrotunnel. Max Qian, CC BY-SA 4.0
   - image: images/join-fast-chips.jpg
-    credit: J.M. Pearce, CC BY-SA 4.0
+    credit: Shredded plastic for recycling. J.M. Pearce, CC BY-SA 4.0
   - image: images/join-fast-pv.jpg
-    credit: J.M. Pearce, CC BY-SA 4.0
+    credit: Outdoor agrivoltaic array. J.M. Pearce, CC BY-SA 4.0
   image: "images/join-fast-hero.jpg"
   credit: "The FAST agrivoltaic agrotunnel. Photo: Max Qian, CC BY-SA 4.0, via Appropedia."
   # Brief for the final photo; ignored while image is set.

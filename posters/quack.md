@@ -11,7 +11,7 @@ hero:
   layout: diagonal3
   panels:
   - image: images/quack-hero.jpg
-    credit: Fernando Losada Rodríguez, CC BY-SA 4.0
+    credit: Duckweed. Fernando Losada Rodríguez, CC BY-SA 4.0
   - image: images/quack-photobioreactor.jpg
     credit: FAST photobioreactor. Laura Danier, CC BY-SA 4.0
   - image: images/quack-concept.png
@@ -25,7 +25,7 @@ hero:
     duckweed mat (Commons candidates) or the lab's photobioreactor set-up.
 facts:
   - label: "Growth"
-    value: "Closed, sterilizable culture loop"
+    value: "Closed, sterilizable loop"
   - label: "Harvest"
     value: "Robotic, without opening the system"
   - label: "Sensing"
@@ -55,8 +55,8 @@ sources:
   - "Position details (on-site, 1 position, deadline 7 Jan 2027) are from the original QUACK poster."
 ---
 
-Duckweed is the fastest-growing flowering plant and is rich in protein, but
-growing it cleanly at scale takes constant attention. QUACK is an open-source
+Duckweeds are among the fastest-growing flowering plants and are rich in
+protein, but growing them cleanly at scale takes constant attention. QUACK is an open-source
 kit that grows duckweed in a closed, sterilizable loop, monitors it with
 sensors, and harvests it robotically, so research cultures stay clean and
 growth is repeatable.

@@ -24,7 +24,7 @@ facts:
   - label: "Partner"
     value: "Boys Town National Research Hospital"
   - label: "Funding"
-    value: "Oberkotter Foundation, US\\$4.4 million over four years"
+    value: "Oberkotter Foundation, US\\$4.4M over four years"
   - label: "FAST's part"
     value: "Printing the predicted earmolds and developing how they are made"
 work:

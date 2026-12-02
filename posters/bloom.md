@@ -11,9 +11,9 @@ hero:
   layout: diagonal3
   panels:
   - image: images/bloom-substrate.jpg
-    credit: Livehealthy, CC BY-SA 4.0
+    credit: Spent-coffee blocks. Livehealthy, CC BY-SA 4.0
   - image: images/bloom-hero.jpg
-    credit: Shreevaishnavi96, CC BY-SA 4.0
+    credit: Oyster mushrooms. Shreevaishnavi96, CC BY-SA 4.0
   - image: images/bloom-concept.png
     credit: Concept rendering
     placeholder: The BLOOM chamber with mushrooms fruiting on its baking-sheet trays.
@@ -54,7 +54,7 @@ sources:
 ---
 
 Mushrooms turn agricultural and food waste into protein, in the dark, in a
-small space. BLOOM is an open-source grow chamber built from standard baking
-sheets, with controlled climate and filtered air, for resilient and
+small space. BLOOM is an open-source grow chamber with controlled
+climate and filtered air, for resilient and
 decentralized food production. It continues the lab's work on foods that keep
 people fed when conventional farming fails.

@@ -11,9 +11,9 @@ hero:
   layout: diagonal3
   panels:
   - image: images/sprout-hero.jpg
-    credit: EmilyBP, CC BY-SA 4.0
+    credit: FAST agrotunnel. EmilyBP, CC BY-SA 4.0
   - image: images/sprout-berries.jpg
-    credit: J.M. Pearce, CC BY-SA 4.0
+    credit: Agrotunnel strawberries. J.M. Pearce, CC BY-SA 4.0
   - image: images/sprout-concept.png
     credit: Concept rendering
     placeholder: The SPROUT chamber, or its CAD render, with plants under its lights.
@@ -37,7 +37,7 @@ work:
   - "Sensing and closed-loop control of light, climate and CO₂"
   - "Nutrient dosing hardware and firmware"
   - "A printable, low-cost frame anyone can build"
-  - "Validation runs: do two chambers grow the same plant?"
+  - "Validation: do two chambers grow the same plant?"
 looking_for:
   - "Embedded or control-systems experience"
   - "Interest in plant science or agriculture"
