@@ -56,6 +56,22 @@ Western Purple #4F2683, #9676BE, #D7D3DF), a three-quarter view through an 85 mm
 lens, and the product kept mostly in shadow with one functional feature lit.
 Change the look in `studio.py`, not per project, so the set stays consistent.
 
+## Photos held out of this repo
+
+Two posters have printed versions that use photos not committed here, so the
+repo builds them with placeholders (ALLEars) or other photos (Join FAST):
+
+- **ALLEars:** two stills from Western Health Sciences' video "Western
+  University using AI and 3D printing to develop custom earmolds for children"
+  (<https://youtu.be/1YooQhXrUeM>), at 54 s and 107 s. © Western University;
+  needs Western Communications' permission before it is published.
+- **Join FAST:** the FAST group photo of November 2026. It shows about 22
+  identifiable people and the photographer is not recorded; it needs the
+  group's agreement and a credit before it is published.
+
+Once cleared, add the file to `posters/images/` and point the poster's panel
+at it.
+
 ## Checks the build makes
 
 - The poster fits on one page. The layout flows, so text that does not fit

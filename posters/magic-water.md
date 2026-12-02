@@ -10,8 +10,12 @@ hero:
   # Multi-photo hero. Delete `layout` and `panels` to go back to the single photo.
   layout: diagonal
   panels:
-  - placeholder: The smart jar lid on a jar of salt water, mid-run.
-  - placeholder: The handheld bottle pen and its control board, on the bench.
+  - image: images/magic-water-concept.png
+    credit: Concept rendering
+    placeholder: The smart jar lid on a jar of salt water, mid-run.
+  - image: images/magic-water-chlorine-test.jpg
+    credit: Free chlorine test on treated water. JonnyTwoDogs, CC BY-SA 4.0
+    placeholder: A real photo of the jar lid or the pen prototype on the bench.
   placeholder: >-
     The smart jar lid and the handheld bottle pen on the bench, with the
     control board beside them. A real prototype photo or a CAD render.

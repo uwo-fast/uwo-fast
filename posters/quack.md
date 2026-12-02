@@ -14,7 +14,9 @@ hero:
     credit: Fernando Losada Rodríguez, CC BY-SA 4.0
   - image: images/quack-photobioreactor.jpg
     credit: FAST photobioreactor. Laura Danier, CC BY-SA 4.0
-  - placeholder: The QUACK rack with duckweed covering its trays.
+  - image: images/quack-concept.png
+    credit: Concept rendering
+    placeholder: The QUACK rack with duckweed covering its trays.
   image: "images/quack-hero.jpg"
   credit: "Duckweed (Lemna minor). Photo: Fernando Losada Rodríguez, CC BY-SA 4.0, via Wikimedia Commons."
   # Brief for the final photo; ignored while image is set.

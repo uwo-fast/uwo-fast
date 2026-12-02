@@ -14,7 +14,9 @@ hero:
     credit: Livehealthy, CC BY-SA 4.0
   - image: images/bloom-hero.jpg
     credit: Shreevaishnavi96, CC BY-SA 4.0
-  - placeholder: The BLOOM chamber with mushrooms fruiting on its baking-sheet trays.
+  - image: images/bloom-concept.png
+    credit: Concept rendering
+    placeholder: The BLOOM chamber with mushrooms fruiting on its baking-sheet trays.
   image: "images/bloom-hero.jpg"
   credit: "Oyster mushrooms. Photo: Shreevaishnavi96, CC BY-SA 4.0, via Wikimedia Commons."
   # Brief for the final photo; ignored while image is set.

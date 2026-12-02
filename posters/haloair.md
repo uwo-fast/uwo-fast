@@ -10,8 +10,12 @@ hero:
   # Multi-photo hero. Delete `layout` and `panels` to go back to the single photo.
   layout: diagonal
   panels:
-  - placeholder: The HaloAir prototype close up, sensor display lit.
-  - placeholder: HaloAir in use in a classroom or meeting room.
+  - image: images/haloair-concept.png
+    credit: Concept rendering
+    placeholder: The HaloAir prototype close up, sensor display lit.
+  - image: images/haloair-seminar-room.jpg
+    credit: Seminar room, University of Kent. RyuMinjoo, CC BY-SA 4.0
+    placeholder: HaloAir in use in a classroom or meeting room.
   placeholder: >-
     The HaloAir prototype in a classroom or meeting room, with its sensor
     display visible. A real prototype photo or a CAD render; no stock
