@@ -18,7 +18,7 @@ include_universal_notice: true
 - Wear long pants and closed-toe shoes.
 - Keep resin work inside the resin printer area.
 - Check that waste containers, wipes, tools, and cleanup supplies are available before starting.
-- Keep resin and wash solvents away from ignition sources unless the approved setup says otherwise.
+- Keep resin and wash solvents (IPA) away from ignition sources.
 - The resin printer setup currently covers the Prusa SL1S and CW1S.
 
 ## While Working
@@ -41,9 +41,9 @@ include_universal_notice: true
 
 ## Exposure Or Spill
 
-- For skin or eye exposure, follow emergency procedures immediately and report the incident.
+- Eyes: flush at the eyewash beside the sink for 15 to 20 minutes. Skin: wash with running water for 15 to 20 minutes, using soap only if the resin SDS says to; never IPA. Then report the incident.
 - Minor cleanup means a small drip or smear that a trained user can clean immediately without spreading contamination or using unusual PPE.
-- For larger spills, spills outside the resin area, strong odor, skin/eye exposure, solvent spill, broken vat, leaking bottle, or anything you are not confident cleaning, stop, keep others away, and get help.
+- For larger spills, spills outside the resin area, strong odor, solvent spill, broken vat, leaking bottle, or anything you are not confident cleaning, stop, keep others away, and get help.
 
 ## When Done
 
@@ -55,6 +55,7 @@ include_universal_notice: true
 ## Related
 
 - See [Waste Disposal](waste-disposal.md) before discarding resin or contaminated material.
+- See [Safety Equipment and Incidents](safety-equipment-and-incidents.md) for the eyewash, shower, and emergency numbers.
 
 ## Sources / Procedure Links
 

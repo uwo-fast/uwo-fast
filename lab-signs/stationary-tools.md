@@ -13,13 +13,11 @@ include_universal_notice: true
 
 - Stationary tools in TEB6 require training and sign-off by the PI or a post-doc before use.
 - This includes the drill press, miter saw, scroll saw, and any other fixed or bench-mounted powered tool.
-- If you have not been signed off, do not use the tool. Ask the PI or a post-doc who can train you.
-- Sign-off is by the PI or a post-doc directly. There is no form to look up.
+- Not signed off? Do not use the tool; ask the PI or a post-doc to train you. There is no form.
 
 ## Before Use
 
-- Wear required PPE.
-- Wear long pants and closed-toe shoes.
+- Wear required PPE, long pants, and closed-toe shoes.
 - NEVER wear gloves, rings, watches, or bracelets on drill presses, miter/scroll/table saws, or any machine where they could be caught in a rotating or reciprocating tool.
 - Tie back long hair, roll sleeves above the elbow, and keep loose clothing and lanyards clear of moving parts.
 - Gloves may be used to handle blades, burrs, splintery stock, or sharp material after the machine is stopped, isolated, and unable to restart.
@@ -30,8 +28,9 @@ include_universal_notice: true
 
 ## During Use
 
-- Keep hands clear of the cutting path and pinch zones.
-- Do not force the tool.
+- Remove the chuck key before starting the drill press.
+- Unplug the machine before changing or adjusting a blade or bit, or clearing jammed offcuts.
+- Keep hands clear of the cutting path and pinch zones. Do not force the tool.
 - Stop if the tool binds, vibrates, overheats, sparks, smells wrong, or sounds wrong.
 - Do not leave a running tool unattended.
 
@@ -44,7 +43,8 @@ include_universal_notice: true
 
 ## Materials
 
-- Do not cut, drill, sand, or grind materials that may produce hazardous dust or fumes (lead, asbestos, composites, PVC) without a formal containment, ventilation, and PPE plan.
+- NEVER cut, drill, sand, or grind possible asbestos (old tile, insulation). Stop and tell the PI.
+- Do not cut, drill, sand, or grind materials that may produce hazardous dust or fumes (lead, composites, PVC) without a formal containment, ventilation, and PPE plan.
 - Ask before working with unknown materials.
 
 ## Related

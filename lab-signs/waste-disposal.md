@@ -51,7 +51,7 @@ include_universal_notice: true
 | Electronics, circuit boards, cables, or e-waste | Use the e-waste bin on the south wall counter of TEB7. Classed as hazardous waste; never landfill garbage. |
 | Broken glass or sharps | Glass and sharps go in separate containers. See Broken Glass and Sharps. |
 | Aerosols, spray paints, lubricants, oils, greases, or solvents | Use the approved hazardous-waste or special-waste process. Store only in compatible, labeled containers. Keep halogenated and non-halogenated solvents separate and list full chemical names. |
-| Empty chemical/resin bottles or contaminated containers | Do not recycle until the approved procedure says they are empty/clean enough. |
+| Empty chemical/resin bottles or contaminated containers | Do not put in recycling. Empty glass bottles of water-soluble acids or caustics: rinse three times with water, leave uncapped in the fume hood 24 h, then the glass container (Handbook 2.5). Anything else, including resin bottles: ask. |
 
 ## Related
 

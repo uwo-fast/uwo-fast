@@ -39,4 +39,4 @@ include_universal_notice: true
 - Run ABS/ASA only in one of the three enclosed Prusa MK3 printers, with the door closed and the HEPA filter fan on. Two of the five are not enclosed and must not be used for ABS/ASA.
 - Ask before using nylon, composites, carbon fiber, glow, soluble supports, high-temperature, or other unusual materials.
 - If you are unsure whether a printer is safe to use, leave it stopped and ask the PI or a post-doc.
-- If you find a printer issue, fix it immediately if you can do so safely and confidently. Otherwise, stop the printer if needed, message the group so people know not to use it, and contact the PI or a post-doc.
+- If you find a printer issue, clear it only if it is routine and you are trained (a failed print, a dirty bed). Otherwise, stop the printer if needed, message the group so people know not to use it, and contact the PI or a post-doc.

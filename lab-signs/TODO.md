@@ -33,6 +33,19 @@ Nothing.
       categories the lab actually holds. Also confirm "inorganic salts and ordinary organic
       liquids and solids may be stored together", which as written also covers flammables.
 
+- [ ] **soldering-station, eye protection.** The sign says "recommended"; Western's Lab
+      Safety Manual (10.5.2) makes safety glasses with side shields the minimum in a
+      laboratory. Recommended or required at this station?
+- [ ] **printers-resin** names Alessia R. on a public page. Keep the name or use a role
+      such as "the resin printer owner"?
+
+## Check on site
+
+- [ ] **safety-equipment-and-incidents** — the nearest fire alarm pull station; add it to
+      Know The Locations.
+- [ ] **safety-equipment-and-incidents** — which room the sink and eyewash are in, and
+      whether TEB7 has its own fire extinguisher.
+
 ## Local write-ups
 
 - [ ] **soldering-station** — write down the FAST setup and shutdown expectations.

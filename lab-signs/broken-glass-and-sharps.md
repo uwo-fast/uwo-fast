@@ -21,7 +21,7 @@ include_universal_notice: true
 | Item | Action |
 | --- | --- |
 | Clean broken glass | The glass container under the sink. NEVER the regular garbage, and never the sharps container beside it. |
-| Razor blades, needles, scalpel blades, or similar sharps | The sharps container under the sink, beside the glass container. NEVER the glass container: Western requires the two to be kept separate. |
+| Razor blades, needles, scalpel blades, or similar sharps | The sharps container under the sink, beside the glass container. NEVER the glass container: keep sharps and glass in separate containers. |
 | Chemical-contaminated glass or sharps | Western-approved sharps container with a completed Hazardous Material for Disposal label. Ask first. |
 | Unknown contamination | Stop and ask the PI or a post-doc. |
 
