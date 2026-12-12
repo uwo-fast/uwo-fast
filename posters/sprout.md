@@ -13,7 +13,7 @@ hero:
   - image: images/sprout-hero.jpg
     credit: FAST agrotunnel. EmilyBP, CC BY-SA 4.0
   - image: images/sprout-berries.jpg
-    credit: Agrotunnel strawberries. J.M. Pearce, CC BY-SA 4.0
+    credit: Agrotunnel strawberries. Kathryn Hollinrake / Weston Family Foundation, CC BY-SA 4.0
   - image: images/sprout-concept.png
     credit: Concept rendering
     placeholder: The SPROUT chamber, or its CAD render, with plants under its lights.
@@ -34,7 +34,7 @@ facts:
   - label: "Fertigation"
     value: "pH, EC and nutrient dosing"
 work:
-  - "Sensing and closed-loop control of light, climate and CO₂"
+  - "Closed-loop control of light, climate and CO₂"
   - "Nutrient dosing hardware and firmware"
   - "A printable, low-cost frame anyone can build"
   - "Validation: do two chambers grow the same plant?"

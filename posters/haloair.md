@@ -31,7 +31,7 @@ facts:
     value: "Open hardware, open firmware"
 work:
   - "Vapour generation and dosing hardware"
-  - "Sensor feedback: humidity, temperature, concentration"
+  - "Sensors: humidity, temperature, vapour level"
   - "Embedded control and safety limits"
   - "Validation methods and test chambers"
 looking_for:
@@ -48,7 +48,8 @@ sources:
   - "Project description is from the original HaloAir poster; efficacy claims need a source before they go on a poster."
 ---
 
-Airborne infections spread fastest in shared indoor spaces. HaloAir is an
+Airborne infections spread readily in shared indoor spaces. HaloAir is an
 open-source device that keeps a low, measured level of glycol vapour in a
 room's air, using its own sensors to hold the dose in range. The aim is a
-low-cost, verifiable tool for making shared rooms safer, one room at a time.
+low-cost, verifiable tool for testing whether a measured glycol level can
+make shared rooms safer.

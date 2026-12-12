@@ -56,6 +56,31 @@ Western Purple #4F2683, #9676BE, #D7D3DF), a three-quarter view through an 85 mm
 lens, and the product kept mostly in shadow with one functional feature lit.
 Change the look in `studio.py`, not per project, so the set stays consistent.
 
+## Image sources
+
+Every committed photo, where it came from, and what the poster credits.
+Each one is resized or cropped for its panel. Check a new photo's file page
+for the real photographer: an uploader's "own work" tag is not always right.
+
+| File | Author | Licence | Source |
+| --- | --- | --- | --- |
+| `bloom-hero.jpg` | Shreevaishnavi96 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Pleurotus_mushroom.jpg> |
+| `bloom-substrate.jpg` | Livehealthy | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Coffee_substrate_bags.jpg> |
+| `haloair-seminar-room.jpg` | RyuMinjoo | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Seminar_room_at_University_of_Kent.jpg> |
+| `join-fast-chips.jpg` | Nathan Shaiyen / Michigan Tech | CC BY | <https://www.appropedia.org/File:Chips2forrecycling.jpg>, from The Conversation |
+| `join-fast-hero.jpg` | Max Qian | CC BY-SA 4.0 | <https://www.appropedia.org/File:Tunnel-front-angled.jpg> |
+| `join-fast-pv.jpg` | J.M. Pearce | CC BY-SA 4.0 | <https://www.appropedia.org/File:Outsiderack.png> |
+| `magic-water-chlorine-test.jpg` | JonnyTwoDogs | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Free_chlorine_testing.jpg> |
+| `quack-hero.jpg` | Fernando Losada Rodríguez | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Lemna_minor.006_-_Ruta_do_Perdouro_(Burela).jpg> |
+| `quack-photobioreactor.jpg` | Laura Danier | CC BY-SA 4.0 | <https://www.appropedia.org/File:Photobioreactor_2_set_up.png> |
+| `sprout-berries.jpg` | Kathryn Hollinrake / Weston Family Foundation | CC BY-SA 4.0 | <https://www.appropedia.org/File:Flowering_berries.jpg>, uploaded by J.M. Pearce |
+| `sprout-hero.jpg` | EmilyBP | CC BY-SA 4.0 | <https://www.appropedia.org/File:Vertical_Hydroponic_Farm_with_LED_Lighting.jpg> |
+| `sublime-hero.jpg` | Matylda Sęk | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Benchtop_freeze-drier.jpg> |
+| `sublime-iss-vial.jpg` | NASA | Public domain | <https://commons.wikimedia.org/wiki/File:Iss065e094345.jpg> |
+
+The `*-concept.png` files are rendered from `posters/concepts/` and carry no
+third-party rights.
+
 ## Photos held out of this repo
 
 Two posters have printed versions that use photos not committed here, so the

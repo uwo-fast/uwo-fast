@@ -13,7 +13,7 @@ hero:
   - image: images/join-fast-hero.jpg
     credit: Agrivoltaic agrotunnel. Max Qian, CC BY-SA 4.0
   - image: images/join-fast-chips.jpg
-    credit: Shredded plastic for recycling. J.M. Pearce, CC BY-SA 4.0
+    credit: Shredded plastic for recycling. Nathan Shaiyen / Michigan Tech, CC BY
   - image: images/join-fast-pv.jpg
     credit: Outdoor agrivoltaic array. J.M. Pearce, CC BY-SA 4.0
   image: "images/join-fast-hero.jpg"
@@ -54,6 +54,6 @@ sources:
 
 FAST, the Free Appropriate Sustainability Technology group, designs low-cost,
 open-source hardware that anyone can build, repair and adapt. We work on solar
-power and agrivoltaics, distributed recycling and 3-D printing, scientific
+power and agrivoltaics, distributed recycling and 3D printing, scientific
 equipment, frugal medical devices and resilient food, and we publish
 everything openly so it can be used where it is needed most.

@@ -51,6 +51,6 @@ sources:
 ---
 
 Freeze-drying (lyophilization) makes vaccines, medicines and diagnostics
-shelf-stable without a cold chain, but lab freeze dryers are costly and hard to
+far more stable, easing their dependence on the cold chain, but lab freeze dryers are costly and hard to
 service. SUBLIME is an open-source lyophilizer designed to be built, run and
-repaired locally, with every drawing, part list and line of firmware published.
+repaired locally, with every drawing, parts list and line of firmware published.
