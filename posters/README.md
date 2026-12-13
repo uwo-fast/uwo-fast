@@ -90,9 +90,9 @@ repo builds them with placeholders (ALLEars) or other photos (Join FAST):
   University using AI and 3D printing to develop custom earmolds for children"
   (<https://youtu.be/1YooQhXrUeM>), at 54 s and 107 s. © Western University;
   needs Western Communications' permission before it is published.
-- **Join FAST:** the FAST group photo of November 2026. It shows about 22
-  identifiable people and the photographer is not recorded; it needs the
-  group's agreement and a credit before it is published.
+- **Join FAST:** the FAST group photo of November 2026, by Christopher
+  Kindratsky, who shared it with the group to use freely. It shows about 22
+  identifiable people; it needs the group's agreement before it is published.
 
 Once cleared, add the file to `posters/images/` and point the poster's panel
 at it.
