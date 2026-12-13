@@ -1,0 +1,16 @@
+/* Western University brand colours. Last checked: 2026-12-13.
+ * Source: https://brand.westernu.ca/visual-identity/colours.html
+ * See branding/western/README.md for usage rules: purple leads; accents
+ * (sky, spring, vivid, tiger) are for small details only; black is text only. */
+:root {
+	--western-purple: #4f2683;
+	--western-white: #ffffff;
+	--western-orchid: #8f55e0;
+	--western-deep-focus: #201436;
+	--western-black: #000000;
+	--western-grey: #818284;
+	--western-sky: #7deafb;
+	--western-spring: #b9f876;
+	--western-vivid: #fcf05e;
+	--western-tiger: #f0a757;
+}
