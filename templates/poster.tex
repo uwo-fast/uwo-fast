@@ -33,13 +33,19 @@
 \definecolor{muted}{HTML}{5C5866}
 \definecolor{tint}{HTML}{F2EEF7}
 \definecolor{rule}{HTML}{D6D0DF}
+% Western Deep Focus, Orchid and Tiger (branding/western/). Tiger is an accent:
+% small details only, per Western's rules.
+\definecolor{deepfocus}{HTML}{201436}
+\definecolor{orchid}{HTML}{8F55E0}
+\definecolor{tiger}{HTML}{F0A757}
+\definecolor{lilac}{HTML}{D7D3DF}
 
 \color{ink}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \linespread{1.12}
-\setlist[itemize]{leftmargin=1.1em,itemsep=2.5pt,topsep=3pt,parsep=0pt,label={\color{accent}\textbullet}}
+\setlist[itemize]{leftmargin=1.1em,itemsep=2.5pt,topsep=3pt,parsep=0pt,label={\color{orchid}\textbullet}}
 
 % #1 width, #2 height, #3 image path, #4 credit (may be empty). Scales to
 % fill the box and crops the overflow, so photos of any aspect ratio line up.
@@ -83,15 +89,16 @@
   {\fontsize{9}{11}\selectfont\color{muted} Free Appropriate Sustainability Technology\\Western University}
 \end{minipage}
 
-\vspace{8pt}{\color{rule}\rule{\textwidth}{0.6pt}}\vspace{14pt}
+\vspace{8pt}{\color{accent}\rule{\textwidth}{2.5pt}}\vspace{8pt}
 
 \kicker{$eyebrow$}\\[4pt]
 % Every title reserves room for descenders, whether or not it has any, so a
 % g, p, y or Q does not push the subtitle down on some posters and not others.
 {\condensed\bfseries\fontsize{54}{54}\selectfont\vphantom{Hg}\smash{$title$}}\\[1pt]
+\vspace{2pt}{\color{tiger}\rule{0.9in}{2.5pt}}\\[4pt]
 {\fontsize{19}{23}\selectfont\color{muted} $subtitle$}
 
-\vspace{12pt}
+\vspace{4pt}
 % Facts strip: who, with whom, funded by what.
 $for(facts)$\begin{minipage}[t]{$fact_width$}\raggedright
   {\condensed\fontsize{8.5}{10}\selectfont\color{muted}\addfontfeature{LetterSpace=6}\MakeUppercase{$facts.label$}}\\[2pt]
@@ -148,20 +155,20 @@ $endfor$
 % Apply panel: the one call to action, with the address printed as well as
 % encoded, for anyone whose phone will not scan.
 \begin{tikzpicture}
-  \node[fill=tint,inner xsep=0.3in,inner ysep=0.17in,anchor=south west] (apply) at (0,0) {%
+  \node[fill=deepfocus,text=white,inner xsep=0.3in,inner ysep=0.17in,anchor=south west] (apply) at (0,0) {%
     \begin{minipage}[c]{\dimexpr\textwidth-2.05in\relax}\raggedright
-      {\condensed\bfseries\fontsize{24}{26}\selectfont\color{accent} $apply.heading$}%
+      {\condensed\bfseries\fontsize{24}{26}\selectfont\color{white} $apply.heading$}%
 $if(apply.details)$
-      \hspace{10pt}{\medium\fontsize{10.5}{12}\selectfont\color{accent}$for(apply.details)$$apply.details$$sep$ · $endfor$}%
+      \hspace{10pt}{\medium\fontsize{10.5}{12}\selectfont\color{tiger}$for(apply.details)$$apply.details$$sep$ · $endfor$}%
 $endif$
       \\[6pt]
       {\fontsize{10.5}{14}\selectfont $apply.text$}\\[6pt]
       {\medium\fontsize{11}{13}\selectfont $apply_display$}\\[8pt]
-      {\fontsize{9}{11.5}\selectfont\color{muted}{\medium We are looking for:} $for(looking_for)$$looking_for$$sep$ · $endfor$}
+      {\fontsize{9}{11.5}\selectfont\color{lilac}{\medium We are looking for:} $for(looking_for)$$looking_for$$sep$ · $endfor$}
     \end{minipage}\hspace{0.25in}%
-    \begin{minipage}[c]{1.2in}\includegraphics[width=1.2in]{$qr_path$}\end{minipage}%
+    \begin{minipage}[c]{1.2in}\fcolorbox{white}{white}{\includegraphics[width=1.1in]{$qr_path$}}\end{minipage}%
   };
-  \fill[accent] (apply.south west) rectangle ([xshift=5pt]apply.north west);
+  \fill[tiger] (apply.south west) rectangle ([xshift=5pt]apply.north west);
 \end{tikzpicture}
 
 \vspace{8pt}
