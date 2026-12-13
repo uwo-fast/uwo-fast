@@ -1,0 +1,172 @@
+{
+  "lastChecked": "2026-12-13",
+  "source": "https://brand.westernu.ca/visual-identity/colours.html",
+  "note": "Hex is authoritative here. Western lists Orchid RGB 154,100,246 and Sky RGB 125,234,250, which do not match their hex values.",
+  "colors": [
+    {
+      "name": "Western Purple",
+      "group": "primary",
+      "hex": "#4F2683",
+      "rgbListed": [
+        79,
+        38,
+        131
+      ],
+      "cmyk": [
+        82,
+        100,
+        0,
+        12
+      ],
+      "pms": "268 C"
+    },
+    {
+      "name": "White",
+      "group": "primary",
+      "hex": "#FFFFFF",
+      "rgbListed": [
+        255,
+        255,
+        255
+      ],
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pms": null
+    },
+    {
+      "name": "Orchid",
+      "group": "secondary",
+      "hex": "#8F55E0",
+      "rgbListed": [
+        154,
+        100,
+        246
+      ],
+      "cmyk": null,
+      "pms": "265 C"
+    },
+    {
+      "name": "Deep Focus",
+      "group": "secondary",
+      "hex": "#201436",
+      "rgbListed": [
+        32,
+        20,
+        54
+      ],
+      "cmyk": [
+        85,
+        90,
+        45,
+        60
+      ],
+      "pms": "275 C"
+    },
+    {
+      "name": "Black",
+      "group": "secondary",
+      "hex": "#000000",
+      "rgbListed": [
+        0,
+        0,
+        0
+      ],
+      "cmyk": [
+        0,
+        0,
+        0,
+        100
+      ],
+      "pms": "Black 6 C"
+    },
+    {
+      "name": "Grey",
+      "group": "secondary",
+      "hex": "#818284",
+      "rgbListed": [
+        129,
+        130,
+        132
+      ],
+      "cmyk": [
+        0,
+        0,
+        0,
+        60
+      ],
+      "pms": "Cool Gray 6 C"
+    },
+    {
+      "name": "Sky",
+      "group": "accent",
+      "hex": "#7DEAFB",
+      "rgbListed": [
+        125,
+        234,
+        250
+      ],
+      "cmyk": [
+        40,
+        0,
+        0,
+        0
+      ],
+      "pms": null
+    },
+    {
+      "name": "Spring",
+      "group": "accent",
+      "hex": "#B9F876",
+      "rgbListed": [
+        185,
+        248,
+        118
+      ],
+      "cmyk": [
+        40,
+        0,
+        80,
+        0
+      ],
+      "pms": null
+    },
+    {
+      "name": "Vivid",
+      "group": "accent",
+      "hex": "#FCF05E",
+      "rgbListed": [
+        252,
+        240,
+        94
+      ],
+      "cmyk": [
+        5,
+        0,
+        75,
+        0
+      ],
+      "pms": null
+    },
+    {
+      "name": "Tiger",
+      "group": "accent",
+      "hex": "#F0A757",
+      "rgbListed": [
+        240,
+        167,
+        87
+      ],
+      "cmyk": [
+        0,
+        20,
+        80,
+        0
+      ],
+      "pms": null
+    }
+  ]
+}
