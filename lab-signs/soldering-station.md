@@ -27,11 +27,11 @@ include_universal_notice: true
 
 ## When Done
 
-- Turn the station off.
+- While the tip is still hot, clean it on the sponge or brass wool and tin it with a little solder.
 - Return the iron to its stand.
-- Clean the tip on the sponge or brass wool, tin it with a little solder, then let the iron cool safely.
+- Turn the station off and let the iron cool in the stand.
 - Put tools, solder, flux, and small parts back where they belong.
-- Sort waste: e-waste to its bin, non-hazardous to garbage, and hazardous solder/flux/contaminated waste to the hazardous-waste container or ask.
+- Sort waste: e-waste to its bin, non-hazardous to garbage, and for leaded solder, dross, or flux-contaminated waste, ask the PI or a post-doc.
 - Wash your hands after soldering, especially if leaded solder may have been used.
 
 ## Ask First
@@ -44,3 +44,8 @@ include_universal_notice: true
 
 - Practice build guide: <https://cameronbrooks11.github.io/transistor-tester-m12864/guide.html>
 - Practice build repository: <https://github.com/CameronBrooks11/transistor-tester-m12864>
+
+## Sources / Procedure Links
+
+- Lab Safety Manual: <https://www.uwo.ca/hr/form_doc/health_safety/doc/manuals/lab_safety_manual.pdf>
+- Hazardous Waste Handbook: <https://www.uwo.ca/hr/form_doc/health_safety/doc/manuals/hazardous_handbook.pdf>

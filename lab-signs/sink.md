@@ -28,14 +28,14 @@ include_universal_notice: true
 
 | Item | Sink? | Action |
 | --- | --- | --- |
-| Clean water and handwashing after non-chemical work | Yes | Keep the area clean. |
+| Clean water, and handwashing after lab work or removing gloves | Yes | Keep the area clean. |
 | Chemical container or contaminated tool | No | Follow the waste-disposal procedure or ask. |
 | Oil, grease, lubricant, resin, or solvent | No | Collect as directed by the waste-disposal procedure. |
 | Acid, base, or unknown liquid | No | Do not neutralize, dilute, or pour it out unless an approved procedure explicitly says so. |
 
 ## Emergency Note
 
-- For chemical exposure to skin or eyes, follow emergency procedures immediately and report the incident.
+- Chemical in the eyes: use the eyewash beside this sink and flush for 15 to 20 minutes. On skin: wash with running water for 15 to 20 minutes. Then report the incident.
 
 ## Related
 

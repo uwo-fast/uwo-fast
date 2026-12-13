@@ -40,7 +40,7 @@ Gloves are decided by whether one can be pulled in, not by which tool it is.
 - NEVER hold the workpiece in a gloved hand near a moving tool. Clamp it instead.
 - Gloves are appropriate for the angle grinder when you hold the tool with both hands, to protect against sparks, abrasion, and hot or sharp material.
 - For handheld circular saws, follow the manufacturer instructions and site-specific procedure rather than assuming gloves are required.
-- Gloves may be used to handle blades, burrs, or sharp stock after the tool is stopped, unplugged or battery-isolated, and unable to restart.
+- Once the tool is stopped, unplugged or battery-isolated, and unable to restart, gloves may be used to handle blades, burrs, or sharp stock.
 
 ## Where To Work
 
@@ -54,12 +54,12 @@ Gloves are decided by whether one can be pulled in, not by which tool it is.
 - Let the tool reach speed before contacting the work.
 - Do not force the tool. Stop if it binds, grabs, overheats, vibrates, smokes, smells wrong, or sounds wrong.
 - Keep guards in place and working.
+- Turn off and unplug the tool or remove the battery before changing bits, blades, discs, or abrasives, or clearing a jam.
 - Wait for the tool to stop completely before setting it down.
 - Keep dust, sparks, chips, and offcuts contained and away from people, chemicals, resin, and flammables.
 
 ## When Done
 
-- Turn off and unplug the tool or remove the battery before changing bits, blades, discs, or abrasives.
 - Put tools, batteries, chargers, bits, blades, discs, clamps, and PPE back where they belong.
 - Clean dust, chips, scraps, and offcuts from the area.
 - If you find a defective tool, stop using it, write a clear notice on the tool, and safely prevent operation if possible: remove the battery, unplug it, or physically block the control without damaging the tool.
@@ -70,7 +70,8 @@ Gloves are decided by whether one can be pulled in, not by which tool it is.
 - Hand-held tools are on an honour system: if you are not familiar and experienced with the tool, get training first.
 - Stationary tools in TEB6 require training and sign-off by the PI or a post-doc.
 - Ask before cutting, grinding, sanding, or drilling unknown material.
-- Do not cut, grind, sand, or drill materials that may produce hazardous dust or fumes, such as lead, asbestos, composites, or PVC, unless there is a formal containment/ventilation/PPE plan.
+- NEVER cut, grind, sand, or drill possible asbestos (old tile, insulation). Stop and tell the PI.
+- Do not cut, grind, sand, or drill materials that may produce hazardous dust or fumes, such as lead, composites, or PVC, unless there is a formal containment/ventilation/PPE plan.
 - Ask before making sparks, dust, fumes, or noise that could affect nearby people or work.
 - Ask before working alone with a tool that can cause serious injury.
 

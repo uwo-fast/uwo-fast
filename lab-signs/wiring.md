@@ -47,7 +47,7 @@ Check voltage, current, power, connector rating, wire rating, fuse/protection, s
 
 - Inspect for exposed conductors, wrong polarity, loose terminals, damaged insulation, and missing strain relief.
 - Check that fuses, breakers, connectors, wires, and supplies are rated for the expected load.
-- Review-required wiring, including mains, high power, heaters, motors and batteries, needs qualified review and first-power-up approval: ask Cameron B. or Dr. Pearce for the reviewer.
+- Review-required wiring, including mains, high power, heaters, motors and large batteries, needs qualified review and first-power-up approval: ask Cameron B. or Dr. Pearce for the reviewer.
 - Stay with the equipment during first power-up and be ready to disconnect power.
 
 ## Sources / Procedure Links

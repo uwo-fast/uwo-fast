@@ -22,8 +22,8 @@ include_universal_notice: true
 | Item | Preferred action | Notes |
 | --- | --- | --- |
 | Clean plates, blanks, blocks, containers, or simple offcuts | Reuse | Keep only if someone can realistically use it again. |
-| Clean known PLA, PETG, or ABS print waste | FAST polymer recycling | Use the black material-labeled cans near the TEB6 shredders/extruders. Mixed color is OK within one polymer; mixed polymer is not accepted. |
-| Small skirts, FFF purge lines, tiny scraps, dirty prints, composite prints, TPU/TPE, nylon, or mixed-polymer waste | Garbage or ask | Do not put these in polymer recycling. |
+| Clean known PLA, PETG, or ABS print waste, including purge of one known polymer from either printer type | FAST polymer recycling | Use the black material-labeled cans near the TEB6 shredders/extruders. Mixed color is OK within one polymer; mixed polymer is not accepted. |
+| Small skirts, purge of mixed or unknown polymer, tiny scraps, dirty prints, composite prints, TPU/TPE, nylon, or mixed-polymer waste | Garbage or ask | Do not put these in polymer recycling. |
 | Paper or cardboard | Paper/cardboard recycling | Small bins are by the TEB6/TEB7 doors; large blue bins are in hallways or the loading dock area. |
 | Clean accepted containers | Container recycling | Confirm the campus stream before using it. |
 | Food-contaminated or dirty non-hazardous waste | Garbage | Do not contaminate recycling streams. |
@@ -51,7 +51,7 @@ include_universal_notice: true
 | Electronics, circuit boards, cables, or e-waste | Use the e-waste bin on the south wall counter of TEB7. Classed as hazardous waste; never landfill garbage. |
 | Broken glass or sharps | Glass and sharps go in separate containers. See Broken Glass and Sharps. |
 | Aerosols, spray paints, lubricants, oils, greases, or solvents | Use the approved hazardous-waste or special-waste process. Store only in compatible, labeled containers. Keep halogenated and non-halogenated solvents separate and list full chemical names. |
-| Empty chemical/resin bottles or contaminated containers | Do not recycle until the approved procedure says they are empty/clean enough. |
+| Empty chemical/resin bottles or contaminated containers | Do not put in recycling. Empty glass bottles of water-soluble acids or caustics: rinse three times with water, leave uncapped in the fume hood 24 h, then the glass container (Handbook 2.5). Anything else, including resin bottles: ask. |
 
 ## Related
 

@@ -37,7 +37,7 @@ Every melt degrades the polymer, so recycled stock is not indefinitely reusable.
 
 - **The container label is the log.** Write the polymer and the cycle number on every feedstock container, and increment it when a batch is shredded and refilled.
 - Single-source PLA or PETG: up to **3 cycles**.
-- Mixed-source shred: up to **2 cycles**.
+- Same polymer from several sources (e.g. PLA shred from different spools or users): up to **2 cycles**. Mixed polymers: never.
 - Past that, or if the label is missing or the count unknown, treat the batch as non-structural only, or ask before using it at all.
 
 ## Before You Print

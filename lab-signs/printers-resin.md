@@ -3,13 +3,13 @@ title: "Resin Printers"
 slug: "printers-resin"
 version: "0.1"
 status: "review"
-review_owner: "PI / post-doc; Alessia R."
+review_owner: "PI / post-doc; resin printer owner"
 include_universal_notice: true
 ---
 
 # Resin Printers
 
-<!-- Alessia R. should review this sign after initial posting. Release and post a revised version if she identifies needed changes. -->
+<!-- The resin printer owner reviews this sign after initial posting. Release and post a revised version if they identify needed changes. -->
 
 ## Before You Print
 
@@ -18,7 +18,7 @@ include_universal_notice: true
 - Wear long pants and closed-toe shoes.
 - Keep resin work inside the resin printer area.
 - Check that waste containers, wipes, tools, and cleanup supplies are available before starting.
-- Keep resin and wash solvents away from ignition sources unless the approved setup says otherwise.
+- Keep resin and wash solvents (IPA) away from ignition sources.
 - The resin printer setup currently covers the Prusa SL1S and CW1S.
 
 ## While Working
@@ -37,13 +37,13 @@ include_universal_notice: true
 | IPA or other resin wash solvent | Collect in the designated hazardous-waste container. Keep away from ignition sources. |
 | Resin-contaminated wipes, gloves, supports, filters, bottles, or failed prints | Collect in the designated resin waste bag/container unless fully cured and the approved procedure says otherwise. |
 | Finished parts | Wash and cure according to the approved workflow before normal handling. Fully cured, uncontaminated resin parts may go to garbage if local procedure allows; do not recycle cured resin. |
-| Unknown or mixed waste | Stop and ask Alessia R., the PI, a post-doc, or the responsible owner. |
+| Unknown or mixed waste | Stop and ask the resin printer owner, the PI, or a post-doc. |
 
 ## Exposure Or Spill
 
-- For skin or eye exposure, follow emergency procedures immediately and report the incident.
+- Eyes: flush at the eyewash beside the sink for 15 to 20 minutes. Skin: wash with running water for 15 to 20 minutes, using soap only if the resin SDS says to; never IPA. Then report the incident.
 - Minor cleanup means a small drip or smear that a trained user can clean immediately without spreading contamination or using unusual PPE.
-- For larger spills, spills outside the resin area, strong odor, skin/eye exposure, solvent spill, broken vat, leaking bottle, or anything you are not confident cleaning, stop, keep others away, and get help.
+- For larger spills, spills outside the resin area, strong odor, solvent spill, broken vat, leaking bottle, or anything you are not confident cleaning, stop, keep others away, and get help.
 
 ## When Done
 
@@ -55,6 +55,7 @@ include_universal_notice: true
 ## Related
 
 - See [Waste Disposal](waste-disposal.md) before discarding resin or contaminated material.
+- See [Safety Equipment and Incidents](safety-equipment-and-incidents.md) for the eyewash, shower, and emergency numbers.
 
 ## Sources / Procedure Links
 

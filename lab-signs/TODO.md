@@ -3,7 +3,7 @@
 What is left before each sign reaches **v1 / `approved`**. Completed work is not tracked
 here; the git history has it.
 
-Last reviewed: 2026-10-07. See [AUTHORING.md](AUTHORING.md) for the review process,
+Last reviewed: 2026-12-13. See [AUTHORING.md](AUTHORING.md) for the review process,
 reference rules, and approval blockers this list is built from.
 
 Every sign is `status: review` at v0.1. Open questions are tracked here, not on the
@@ -25,13 +25,6 @@ Nothing.
       acids, flammables and oxidizers and should be stored on their own". The current
       arrangement is a knowing trade-off against putting bases in a non-rated cabinet. No
       sign text was changed; this is the PI's call.
-- [ ] **The glove rule** on power tools, resolved from CCOHS, to confirm.
-- [ ] **The FAST phone number label.** 519-661-2111 ext. 86725 reads "FAST lab" on the
-      safety sign. The PI's office, or a general line?
-- [ ] **chemical-and-materials-storage, special-hazard rows.** The peroxide-former,
-      water-reactive and pyrophoric rows read as Western's general list. Keep only the
-      categories the lab actually holds. Also confirm "inorganic salts and ordinary organic
-      liquids and solids may be stored together", which as written also covers flammables.
 
 ## Local write-ups
 
@@ -39,21 +32,15 @@ Nothing.
 - [ ] **soldering-station** — photograph or scan the YIHUA 862BD+ paper manual into
       `equipment/soldering-station.md`. No manufacturer-hosted copy exists online, so the
       paper copy is the only source.
-- [ ] **general-storage** — confirm glassware, strainers and funnels still live in the red
-      standing cabinet bottom drawer.
-- [ ] **waste-disposal / printers-fgf** — confirm the purge split: FFF purge lines go to
-      garbage, FGF purge of a known polymer goes to polymer recycling.
 - [ ] **chemical-and-materials-storage** — the inventory sentence no longer names who
       records the chemical, and dropped "FAST" before the spreadsheet. Restore both if
       they still fit on page 1.
-- [ ] **wiring** — "large batteries" in Stop Before Wiring, "batteries" in the approval
-      bullet. Pick one.
 - [ ] **power-tools** — list the grinder, saw, sander and driver models actually held, so
       their manuals can be gathered.
 
 ## Waiting on someone else
 
-- [ ] **printers-resin** — Alessia R.'s review of the whole sign. AUTHORING says this
+- [ ] **printers-resin** — the resin printer owner's review of the whole sign (Alessia R.). AUTHORING says this
       happens *after* initial posting, so it does not hold up the print run.
 - [ ] **printers-resin** — resin and solvent SDS on file.
 - [ ] **printers-resin** — the hazardous-waste route for resin, wash liquid, wipes and
