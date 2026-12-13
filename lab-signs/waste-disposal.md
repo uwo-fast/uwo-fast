@@ -22,8 +22,8 @@ include_universal_notice: true
 | Item | Preferred action | Notes |
 | --- | --- | --- |
 | Clean plates, blanks, blocks, containers, or simple offcuts | Reuse | Keep only if someone can realistically use it again. |
-| Clean known PLA, PETG, or ABS print waste | FAST polymer recycling | Use the black material-labeled cans near the TEB6 shredders/extruders. Mixed color is OK within one polymer; mixed polymer is not accepted. |
-| Small skirts, FFF purge lines, tiny scraps, dirty prints, composite prints, TPU/TPE, nylon, or mixed-polymer waste | Garbage or ask | Do not put these in polymer recycling. |
+| Clean known PLA, PETG, or ABS print waste, including purge of one known polymer from either printer type | FAST polymer recycling | Use the black material-labeled cans near the TEB6 shredders/extruders. Mixed color is OK within one polymer; mixed polymer is not accepted. |
+| Small skirts, purge of mixed or unknown polymer, tiny scraps, dirty prints, composite prints, TPU/TPE, nylon, or mixed-polymer waste | Garbage or ask | Do not put these in polymer recycling. |
 | Paper or cardboard | Paper/cardboard recycling | Small bins are by the TEB6/TEB7 doors; large blue bins are in hallways or the loading dock area. |
 | Clean accepted containers | Container recycling | Confirm the campus stream before using it. |
 | Food-contaminated or dirty non-hazardous waste | Garbage | Do not contaminate recycling streams. |

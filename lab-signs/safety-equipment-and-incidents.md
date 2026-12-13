@@ -15,7 +15,7 @@ include_universal_notice: true
 | --- | --- |
 | Fire, injury, or any life-threatening emergency | **911** for London Police, Fire, and EMS |
 | Campus security, non-emergency | 519-661-3300, or extension 83300 |
-| FAST lab | 519-661-2111 extension 86725 |
+| Prof. Pearce (PI) | 519-661-2111 extension 86725 |
 
 Contacts are also posted on the lab doors. Follow Western emergency procedures.
 
@@ -23,13 +23,13 @@ Contacts are also posted on the lab doors. Follow Western emergency procedures.
 
 | Equipment | Location |
 | --- | --- |
-| Eyewash | Beside the sink. |
-| Safety shower | Hallway outside the lab; left from TEB6, right from TEB7. |
+| Eyewash | Beside the sink in TEB6. |
+| Safety shower | Hallway; left from TEB6, right from TEB7. |
 | Spill kit | Hallway wall beside the safety shower. |
 | First aid kit | West-wall TEB7 cabinet, large red safety-kit symbol. |
 | Lab safety binder | West-wall TEB7 safety cabinet with the first aid kit. |
 | Fire extinguisher | Immediately beside the TEB6 door to the hallway. |
-| Emergency contacts | Posted on lab doors facing the hallway. |
+| Fire alarm pull station | Out the TEB6 door: right, then right at the next hall. |
 
 ## If Something Goes Wrong
 

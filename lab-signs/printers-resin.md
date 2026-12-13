@@ -3,13 +3,13 @@ title: "Resin Printers"
 slug: "printers-resin"
 version: "0.1"
 status: "review"
-review_owner: "PI / post-doc; Alessia R."
+review_owner: "PI / post-doc; resin printer owner"
 include_universal_notice: true
 ---
 
 # Resin Printers
 
-<!-- Alessia R. should review this sign after initial posting. Release and post a revised version if she identifies needed changes. -->
+<!-- The resin printer owner reviews this sign after initial posting. Release and post a revised version if they identify needed changes. -->
 
 ## Before You Print
 
@@ -37,7 +37,7 @@ include_universal_notice: true
 | IPA or other resin wash solvent | Collect in the designated hazardous-waste container. Keep away from ignition sources. |
 | Resin-contaminated wipes, gloves, supports, filters, bottles, or failed prints | Collect in the designated resin waste bag/container unless fully cured and the approved procedure says otherwise. |
 | Finished parts | Wash and cure according to the approved workflow before normal handling. Fully cured, uncontaminated resin parts may go to garbage if local procedure allows; do not recycle cured resin. |
-| Unknown or mixed waste | Stop and ask Alessia R., the PI, a post-doc, or the responsible owner. |
+| Unknown or mixed waste | Stop and ask the resin printer owner, the PI, or a post-doc. |
 
 ## Exposure Or Spill
 

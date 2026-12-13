@@ -16,7 +16,7 @@ include_universal_notice: true
 - NEVER store bases in the acid cabinet.
 - Do not store oxidizers, toxics, compressed gases, or anything this table does not list by guessing.
 - If you are unsure where something belongs, do not put it away: ask the PI or a post-doc.
-- Inorganic salts and ordinary organic liquids and solids may be stored together. The groups below are the exceptions.
+- Inorganic salts and ordinary organic liquids and solids may be stored together, except flammables, which go in a flammables cabinet. The groups below are the exceptions.
 
 ## Common Local Storage Locations After Compatibility Check
 
@@ -28,7 +28,6 @@ include_universal_notice: true
 | Spray paints, lubricants, hardware-store flammables | Yellow floor cabinet, left when facing the hood | Keep separate from lab-grade solvents. |
 | Peroxide former | Flammable cabinet | Date when opened. Dispose at the SDS limit: 3 months for some ethers, 12 for most others. |
 | Water-reactive | Per SDS, away from water and steam | Examples: sodium and potassium metal, phosphorus pentoxide, aluminum chloride. |
-| Air-reactive (pyrophoric) | Under an appropriate gas, per SDS | Examples: alkyl lithiums, Grignard reagents, white phosphorus. |
 | Oxidizer, toxic, compressed gas, or other special-hazard material | Do not guess from this sign | Check SDS and ask. |
 | Possibly shock sensitive or explosive | Do not move it | Contact Occupational Health and Safety, extension 84847. |
 | Unknown, unlabeled, leaking, damaged, or expired | Do not store | Stop and ask. |
