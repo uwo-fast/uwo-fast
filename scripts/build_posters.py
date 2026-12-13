@@ -177,7 +177,8 @@ def prepare(path: Path, logo: Path) -> dict[str, Any]:
         "hero_height_in": f"{HERO_HEIGHT_IN:.3f}",
         "content_width": f"{CONTENT_WIDTH_IN:.3f}",
         "fact_width": f"{(CONTENT_WIDTH_IN - 0.25 * (len(metadata['facts']) - 1)) / len(metadata['facts']):.3f}in",
-        "last_updated": last_updated_for(path),
+        # One date for the set: the last commit to posters/, so posters sent together match.
+        "last_updated": last_updated_for(POSTERS_DIR),
         "draft": metadata["status"] != "approved",
     })
     prepared = ARTIFACTS_DIR / "prepared" / f"{metadata['slug']}.md"
