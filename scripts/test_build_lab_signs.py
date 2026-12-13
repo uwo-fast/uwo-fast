@@ -54,3 +54,30 @@ class MissingGlyphTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PrintMarginTest(unittest.TestCase):
+    """A US-letter page with one black bar, saved as a PDF by Pillow."""
+
+    def page_with_bar(self, top_in):
+        import tempfile
+        from pathlib import Path
+
+        from PIL import Image, ImageDraw
+
+        dpi = 72
+        image = Image.new("L", (int(8.5 * dpi), 11 * dpi), 255)
+        top = int(top_in * dpi)
+        ImageDraw.Draw(image).rectangle([72, top, 540, top + 20], fill=0)
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        pdf = Path(tmp.name) / "page.pdf"
+        image.save(pdf, resolution=dpi)
+        return pdf
+
+    def test_ink_at_the_edge_fails(self):
+        with self.assertRaises(b.BuildError):
+            b.check_print_margins(self.page_with_bar(0.05), b.ROOT / "demo.md")
+
+    def test_ink_inside_the_margin_passes(self):
+        b.check_print_margins(self.page_with_bar(1.0), b.ROOT / "demo.md")
