@@ -16,6 +16,7 @@ from build_lab_signs import (
     ROOT,
     BuildError,
     check_missing_glyphs,
+    check_print_margins,
     last_updated_for,
     parse_frontmatter,
     relative,
@@ -213,6 +214,7 @@ def render(metadata: dict[str, Any], source: Path) -> Path:
     pages = page_count(output)
     if pages != 1:
         raise BuildError(f"{relative(source)}: poster runs to {pages} pages; cut text to fit one")
+    check_print_margins(output, source)
     return output
 
 

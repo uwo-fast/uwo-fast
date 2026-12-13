@@ -12,6 +12,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -30,7 +31,7 @@ LOGO = ROOT / "branding" / "logos" / "FASTlogobw.png"
 MERMAID_CONFIG = ROOT / "scripts" / "mermaid-puppeteer-config.json"
 QR_DIR = ARTIFACTS_DIR / "qr"
 # A 22mm cell plus a 2mm gap, against a 188mm text width.
-CELLS_PER_ROW = 7
+CELLS_PER_ROW = 8
 
 # The published home of each sign. This is a contract: the QR codes printed onto
 # posted signs cannot be recalled, so the path must not change. See AUTHORING.md.
@@ -235,7 +236,7 @@ def source_qr_block(slug: str, sources: list[tuple[str, str]]) -> str:
     the block is a fixed height whatever the number of sources.
     """
     cells = [
-        "\\begin{minipage}[t]{22mm}\\centering"
+        "\\begin{minipage}[t]{21mm}\\centering"
         f"\\includegraphics[width=20mm,height=20mm]{{{relative(render_qr(f'{slug}-sign', sign_url(slug)))}}}\\\\[1pt]"
         "{\\tiny \\textbf{this sign online}\\par}"
         "\\end{minipage}\\hspace{7mm}"
@@ -243,7 +244,7 @@ def source_qr_block(slug: str, sources: list[tuple[str, str]]) -> str:
     for index, (label, url) in enumerate(sources, start=1):
         path = relative(render_qr(f"{slug}-{index}", url))
         cells.append(
-            "\\begin{minipage}[t]{22mm}\\centering"
+            "\\begin{minipage}[t]{21mm}\\centering"
             f"\\includegraphics[width=20mm,height=20mm]{{{path}}}\\\\[1pt]"
             f"{{\\tiny {escape_latex(label)}\\par}}"
             "\\end{minipage}"
@@ -513,6 +514,38 @@ def check_missing_glyphs(stderr: str, path: Path) -> None:
         raise BuildError(f"{relative(path)}: font cannot render:\n" + "\n".join(missing))
 
 
+# Most printers cannot print within about 0.17-0.25 in of the paper's edge.
+MIN_PRINT_MARGIN_IN = 0.25
+
+
+def check_print_margins(pdf: Path, source: Path, minimum: float = MIN_PRINT_MARGIN_IN) -> None:
+    """Fail if any page has ink closer to the paper's edge than a printer can reach.
+
+    A header or footer placed outside the text area looks fine on screen and is
+    clipped on paper, so the check looks at the rendered page, not the layout.
+    """
+    from PIL import Image, ImageOps
+
+    dpi = 36
+    with tempfile.TemporaryDirectory() as tmp:
+        run(["pdftoppm", "-r", str(dpi), "-gray", "-png", str(pdf), f"{tmp}/page"])
+        for page in sorted(Path(tmp).glob("page*.png")):
+            image = Image.open(page)
+            ink = ImageOps.invert(image).point(lambda v: 255 if v > 20 else 0).getbbox()
+            if ink is None:
+                continue
+            width, height = image.size
+            left, top, right, bottom = ink
+            edges = {"top": top, "bottom": height - bottom, "left": left, "right": width - right}
+            close = {name: px / dpi for name, px in edges.items() if px / dpi < minimum}
+            if close:
+                detail = ", ".join(f"{name} {inches:.2f} in" for name, inches in close.items())
+                raise BuildError(
+                    f"{relative(source)}: ink too close to the page edge to print ({detail}); "
+                    f"keep at least {minimum} in clear"
+                )
+
+
 def check_reference_policy(metadata: dict[str, Any], body: str, path: Path) -> None:
     has_checks = "## Reference Checks Needed" in body
     if not has_checks:
@@ -555,6 +588,7 @@ def build(paths: list[Path]) -> dict[str, Any]:
         prepared.write_text(markdown)
         output_pdf = OUTPUT_DIR / f"{metadata['slug']}.pdf"
         render_pdf(prepared, output_pdf, metadata, path)
+        check_print_margins(output_pdf, path)
         branch_url, pinned_url = source_urls(path, ctx)
         manifest["signs"].append({
             "title": metadata["title"],
