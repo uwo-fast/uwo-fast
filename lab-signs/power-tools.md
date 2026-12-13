@@ -40,7 +40,7 @@ Gloves are decided by whether one can be pulled in, not by which tool it is.
 - NEVER hold the workpiece in a gloved hand near a moving tool. Clamp it instead.
 - Gloves are appropriate for the angle grinder when you hold the tool with both hands, to protect against sparks, abrasion, and hot or sharp material.
 - For handheld circular saws, follow the manufacturer instructions and site-specific procedure rather than assuming gloves are required.
-- Gloves may be used to handle blades, burrs, or sharp stock after the tool is stopped, unplugged or battery-isolated, and unable to restart.
+- Once the tool is stopped, unplugged or battery-isolated, and unable to restart, gloves may be used to handle blades, burrs, or sharp stock.
 
 ## Where To Work
 
