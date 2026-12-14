@@ -108,13 +108,13 @@ jobs:
 
     steps:
       - name: Download lab sign PDFs
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: lab-signs-pdf
           path: signs
 
       - name: Download poster PDFs
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: posters-pdf
           path: posters
