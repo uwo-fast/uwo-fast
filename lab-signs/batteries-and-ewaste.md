@@ -15,7 +15,7 @@ include_universal_notice: true
 | --- | --- |
 | Used batteries of any common type: alkaline, lithium, lead-acid, NiMH | Tape the terminals, then use the battery bin on the south wall counter of TEB7. All types go in the one bin. |
 | Electronics, circuit boards, wires, cables, and e-waste | Use the e-waste bin on the south wall counter of TEB7. |
-| Damaged, swollen, leaking, hot, or unknown batteries | Do not place in the regular battery bin. Stop and ask the PI or a post-doc. |
+| Damaged, swollen, leaking, hot, or unknown batteries | Do not place in the regular battery bin. Stop and ask the PI or a post-doc. Smoking, venting, or hot: keep clear, warn others, pull the alarm, and call 911. |
 
 ## Do Not
 

@@ -29,6 +29,12 @@ include_universal_notice: true
 - Clean minor drips only if you have been trained on the approved resin cleanup process.
 - Stop and ask if there is a spill, leak, damaged vat, unusual odor, or printer fault.
 
+## Exposure Or Spill
+
+- Eyes: flush at the eyewash beside the sink for 15 to 20 minutes, then go to hospital with the resin SDS. Skin: wash with running water for 15 to 20 minutes, using soap only if the resin SDS says to; never IPA. Then report the incident.
+- Minor cleanup means a small drip or smear that a trained user can clean immediately without spreading contamination or using unusual PPE.
+- For larger spills, spills outside the resin area, strong odor, solvent spill, broken vat, leaking bottle, or anything you are not confident cleaning, stop, keep others away, and get help.
+
 ## Waste And Cleanup
 
 | Item | Action |
@@ -38,12 +44,6 @@ include_universal_notice: true
 | Resin-contaminated wipes, gloves, supports, filters, bottles, or failed prints | Collect in the designated resin waste bag/container unless fully cured and the approved procedure says otherwise. |
 | Finished parts | Wash and cure according to the approved workflow before normal handling. Fully cured, uncontaminated resin parts may go to garbage if local procedure allows; do not recycle cured resin. |
 | Unknown or mixed waste | Stop and ask the resin printer owner, the PI, or a post-doc. |
-
-## Exposure Or Spill
-
-- Eyes: flush at the eyewash beside the sink for 15 to 20 minutes. Skin: wash with running water for 15 to 20 minutes, using soap only if the resin SDS says to; never IPA. Then report the incident.
-- Minor cleanup means a small drip or smear that a trained user can clean immediately without spreading contamination or using unusual PPE.
-- For larger spills, spills outside the resin area, strong odor, solvent spill, broken vat, leaking bottle, or anything you are not confident cleaning, stop, keep others away, and get help.
 
 ## When Done
 
