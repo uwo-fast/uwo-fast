@@ -609,10 +609,10 @@ def build(paths: list[Path]) -> dict[str, Any]:
     combined_meta = {
         "title": "FAST Lab Signs",
         "version": "0.1",
-        "status": "draft",
+        "status": "review",
         "review_owner": "PI / post-doc",
     }
-    render_pdf(combined_md, OUTPUT_DIR / "FAST-lab-signs-combined.pdf", combined_meta, SIGNS_DIR / "README.md")
+    render_pdf(combined_md, OUTPUT_DIR / "FAST-lab-signs-combined.pdf", combined_meta, SIGNS_DIR)
 
     manifest_path = OUTPUT_DIR / "manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
