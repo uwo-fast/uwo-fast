@@ -26,7 +26,7 @@ include_universal_notice: true
 - Keep the sash closed except when adjusting equipment or working inside. Raise it 30 to 45 cm (12 to 18 in) for that work, no higher.
 - Keep apparatus at least 15 cm (6 in) inside the sash opening, and raise bulky items slightly so air can pass underneath.
 - Do not put your head inside the hood.
-- Do not use the hood as storage.
+- Do not use the hood as storage, except rinsed empty bottles drying for 24 h (see Waste Disposal).
 - Do not use the hood as a chemical disposal method, biological safety cabinet, or explosion-proof enclosure.
 - NEVER use perchloric acid in this hood. Its FRP liner is not rated for it.
 - Do not block the bottom airfoil or the baffle openings at the back of the hood. Keep the slots clear of dust, and keep paper, foil, and paper towel from being drawn into the duct.

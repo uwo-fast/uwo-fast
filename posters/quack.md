@@ -11,7 +11,7 @@ hero:
   layout: diagonal3
   panels:
   - image: images/quack-hero.jpg
-    credit: Duckweed. Fernando Losada Rodríguez, CC BY-SA 4.0
+    credit: Duckweed. F. Losada Rodríguez, CC BY-SA 4.0
   - image: images/quack-photobioreactor.jpg
     credit: FAST photobioreactor. Laura Danier, CC BY-SA 4.0
   - image: images/quack-concept.png

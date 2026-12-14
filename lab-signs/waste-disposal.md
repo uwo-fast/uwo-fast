@@ -47,11 +47,11 @@ include_universal_notice: true
 | --- | --- |
 | Unknown chemical or unlabeled liquid/solid | Do not discard. Identify or characterize through the approved Western hazardous-waste process. |
 | Batteries | Use the battery bin on the south wall counter of TEB7. All common chemistries are accepted; tape the terminals. |
-| Damaged, swollen, leaking, hot, or unknown batteries | Do not put in the battery bin. Stop and ask the PI or a post-doc. |
+| Damaged, swollen, leaking, hot, or unknown batteries | Do not put in the battery bin. Stop and ask the PI or a post-doc. Smoking, venting, or hot: keep clear, warn others, pull the alarm, and call 911. |
 | Electronics, circuit boards, cables, or e-waste | Use the e-waste bin on the south wall counter of TEB7. Classed as hazardous waste; never landfill garbage. |
 | Broken glass or sharps | Glass and sharps go in separate containers. See Broken Glass and Sharps. |
 | Aerosols, spray paints, lubricants, oils, greases, or solvents | Use the approved hazardous-waste or special-waste process. Store only in compatible, labeled containers. Keep halogenated and non-halogenated solvents separate and list full chemical names. |
-| Empty chemical/resin bottles or contaminated containers | Do not put in recycling. Empty glass bottles of water-soluble acids or caustics: rinse three times with water, leave uncapped in the fume hood 24 h, then the glass container (Handbook 2.5). Anything else, including resin bottles: ask. |
+| Empty chemical/resin bottles or contaminated containers | Do not put in recycling. Empty glass bottles of water-soluble inorganic acids or caustics: rinse three times with water, leave uncapped in the fume hood 24 h, then the glass container (Handbook 2.5). Anything else, including resin bottles: ask. |
 
 ## Related
 

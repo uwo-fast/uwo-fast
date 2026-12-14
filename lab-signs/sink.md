@@ -35,7 +35,7 @@ include_universal_notice: true
 
 ## Emergency Note
 
-- Chemical in the eyes: use the eyewash beside this sink and flush for 15 to 20 minutes. On skin: wash with running water for 15 to 20 minutes. Then report the incident.
+- Chemical in the eyes: use the eyewash beside this sink and flush for 15 to 20 minutes, then go to hospital with the SDS. On skin: wash with running water for 15 to 20 minutes. Then report the incident.
 
 ## Related
 

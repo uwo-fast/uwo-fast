@@ -13,7 +13,7 @@ hero:
   - image: images/sprout-hero.jpg
     credit: FAST agrotunnel. EmilyBP, CC BY-SA 4.0
   - image: images/sprout-berries.jpg
-    credit: Agrotunnel strawberries. Kathryn Hollinrake / Weston Family Foundation, CC BY-SA 4.0
+    credit: Strawberries. K. Hollinrake / Weston Family Fdn., CC BY-SA 4.0
   - image: images/sprout-concept.png
     credit: Concept rendering
     placeholder: The SPROUT chamber, or its CAD render, with plants under its lights.
