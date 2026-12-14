@@ -29,6 +29,9 @@ on:
       - ".github/workflows/build-lab-signs.yml"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Build PDF signs
@@ -69,7 +72,7 @@ jobs:
         run: python scripts/build_lab_signs.py --all
 
       - name: Build poster PDFs
-        run: python scripts/build_posters.py
+        run: python scripts/build_posters.py --png
 
       - name: Upload lab sign PDFs
         uses: actions/upload-artifact@v7
@@ -86,3 +89,55 @@ jobs:
           path: |
             output/posters
             artifacts/posters
+
+  # The website links each sign's printable PDF, and shows each poster, from
+  # one rolling pre-release. Its download URLs never change:
+  #   https://github.com/uwo-fast/uwo-fast/releases/download/pdfs/<sign-slug>.pdf
+  #   https://github.com/uwo-fast/uwo-fast/releases/download/pdfs/poster-<slug>.pdf
+  #   https://github.com/uwo-fast/uwo-fast/releases/download/pdfs/poster-<slug>.png
+  publish:
+    name: Publish PDFs to the pdfs release
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+
+    steps:
+      - name: Download lab sign PDFs
+        uses: actions/download-artifact@v7
+        with:
+          name: lab-signs-pdf
+          path: signs
+
+      - name: Download poster PDFs
+        uses: actions/download-artifact@v7
+        with:
+          name: posters-pdf
+          path: posters
+
+      - name: Name the files for the release
+        run: |
+          mkdir release
+          cp signs/output/lab-signs/*.pdf release/
+          for f in posters/output/posters/*.pdf; do
+            cp "$f" "release/poster-$(basename "$f")"
+          done
+          for f in posters/artifacts/posters/png/*-1.png; do
+            name="$(basename "$f" -1.png)"
+            cp "$f" "release/poster-$name.png"
+          done
+          ls release
+
+      - name: Update the pdfs release
+        run: |
+          if ! gh release view pdfs >/dev/null 2>&1; then
+            gh release create pdfs --prerelease --target "$GITHUB_SHA" \
+              --title "Latest lab sign and poster PDFs" \
+              --notes "Rebuilt from main on every change to the signs or posters. The website links these files; their URLs do not change."
+          fi
+          gh release upload pdfs release/* --clobber
+          gh release edit pdfs --notes "Rebuilt from main on every change to the signs or posters. The website links these files; their URLs do not change. Last built from $GITHUB_SHA."
