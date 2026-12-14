@@ -11,13 +11,19 @@ When you go to make a new repository and select from template. Currently FAST ha
 - [`lab-signs/`](lab-signs/) — the printed safety signs posted in the lab, built to
   PDF by `just build` and published at <https://uwo-fast.github.io/signs/>.
 - [`posters/`](posters/) — one-page recruiting posters for FAST projects, built to PDF
-  by `just posters`.
+  by `just posters` and shown at <https://uwo-fast.github.io/join/>.
+- [`branding/`](branding/) — the FAST logos, the vendored poster font, Western
+  University's colours and type rules, and how to write the lab's name.
 - [`equipment/`](equipment/) — reference records for specific equipment: nameplate data,
   specifications, operating limits. Not printed.
 - `agri-tunnel-sign/`, `teb-6-7-layout/`, `printing-profiles/`, `lab-qr-codes/` — asset
   stores, nothing to build.
 
 Run `just` to see the available commands.
+
+Every change to the signs or posters on `main` is rebuilt by CI and published to the
+[`pdfs` release](https://github.com/uwo-fast/uwo-fast/releases/tag/pdfs), whose file
+URLs do not change; the website links them.
 
 ## Ordering
 
