@@ -11,7 +11,7 @@ hero:
   layout: diagonal3
   panels:
   - image: images/bloom-substrate.jpg
-    credit: Coffee-substrate grow bags. Livehealthy, CC BY-SA 4.0
+    credit: Coffee grow bags. Livehealthy, CC BY-SA 4.0
   - image: images/bloom-hero.jpg
     credit: Oyster mushrooms. Shreevaishnavi96, CC BY-SA 4.0
   - image: images/bloom-concept.png
